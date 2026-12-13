@@ -1,0 +1,6 @@
+{
+  "name": "索菲亚 SofiaStudio · 个人简历与作品集",
+  "description": "个人简历、过往经验项目官方公告归档与自媒体作品集网站",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
